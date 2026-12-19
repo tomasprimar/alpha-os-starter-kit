@@ -1,0 +1,11 @@
+# Ce qui ne part jamais dans la sauvegarde.
+
+# Secrets
+.env
+.env.*
+
+# Fichiers propres à cet ordinateur
+.DS_Store
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.claude/settings.local.json
